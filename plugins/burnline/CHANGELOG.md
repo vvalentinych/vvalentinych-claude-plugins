@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — 2026-12-01
+
+- Fix /burnline:install, /burnline:status and /burnline:uninstall failing with
+  "This command requires approval": the commands now allow their setup script
+  to run without a permission prompt
+
 ## 0.1.0 — 2026-12-01
 
 Initial release.
