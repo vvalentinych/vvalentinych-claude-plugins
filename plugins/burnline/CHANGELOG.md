@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 — 2026-12-01
+
+- Ship the 0.1.1 command fix as an update: the 0.1.1 release still reported
+  version 0.1.0, so existing installs did not pick it up
+
 ## 0.1.1 — 2026-12-01
 
 - Fix /burnline:install, /burnline:status and /burnline:uninstall failing with
