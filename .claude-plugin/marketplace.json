@@ -10,7 +10,7 @@
     {
       "name": "burnline",
       "source": "./plugins/burnline",
-      "description": "Status line with model, context window usage, session cost and rate-limit bars"
+      "description": "Model, context window usage, session cost and rate-limit bars at the bottom of Claude Code"
     }
   ]
 }

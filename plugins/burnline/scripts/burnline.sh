@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Claude Code status line: model · dir · context bar · cost · rate-limit bars.
+# burnline for Claude Code: model · dir · context bar · cost · rate-limit bars.
 # Receives session JSON on stdin; prints one line with ANSI colors.
 input=$(cat)
 # Set BURNLINE_DEBUG=1 to keep the last payload for inspecting field names.

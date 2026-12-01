@@ -1,7 +1,7 @@
 {
   "name": "burnline",
-  "version": "0.1.2",
-  "description": "Status line with model, context window usage, session cost and 5-hour/weekly rate-limit bars",
+  "version": "0.2.0",
+  "description": "Model, context window usage, session cost and 5-hour/weekly rate-limit bars at the bottom of Claude Code",
   "author": {
     "name": "Vadim Kalmykov",
     "email": "vvalentinych.kalmykov@gmail.com",

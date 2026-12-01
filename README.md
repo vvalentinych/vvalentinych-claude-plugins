@@ -6,7 +6,7 @@ Claude Code plugins by Vadim Kalmykov.
 
 | Plugin | Description |
 | --- | --- |
-| [burnline](plugins/burnline) | Status line with model, context window usage, session cost and 5-hour/weekly rate-limit bars |
+| [burnline](plugins/burnline) | Model, context window usage, session cost and 5-hour/weekly rate-limit bars at the bottom of Claude Code |
 
 ## Install
 

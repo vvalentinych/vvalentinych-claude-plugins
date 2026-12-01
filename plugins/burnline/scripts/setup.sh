@@ -1,20 +1,20 @@
 #!/usr/bin/env bash
 # Usage: setup.sh <install|uninstall|sync|status>
-# Copies the status line script to a stable path (plugin cache paths change on
-# every update) and points statusLine in ~/.claude/settings.json at it.
+# Copies burnline to a stable path (plugin cache paths change on every update)
+# and points statusLine in ~/.claude/settings.json at it.
 set -euo pipefail
 
 PLUGIN_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 CLAUDE_DIR=${CLAUDE_CONFIG_DIR:-$HOME/.claude}
 TARGET_DIR="$CLAUDE_DIR/burnline"
-TARGET="$TARGET_DIR/statusline.sh"
+TARGET="$TARGET_DIR/burnline.sh"
 SETTINGS="$CLAUDE_DIR/settings.json"
 
 need_jq() { command -v jq >/dev/null || { echo "burnline: jq is required (install it via your package manager)" >&2; exit 1; }; }
 
 sync_script() {
   mkdir -p "$TARGET_DIR"
-  cp "$PLUGIN_ROOT/scripts/statusline.sh" "$TARGET"
+  cp "$PLUGIN_ROOT/scripts/burnline.sh" "$TARGET"
   chmod +x "$TARGET"
 }
 
@@ -42,7 +42,7 @@ case "${1:-}" in
     need_jq
     if [ "$(current_cmd)" = "$TARGET" ]; then
       write_settings 'del(.statusLine)'
-      echo "Removed statusLine from $SETTINGS"
+      echo "Removed burnline from statusLine in $SETTINGS"
     else
       echo "statusLine does not point to burnline; settings left unchanged"
     fi
@@ -54,7 +54,9 @@ case "${1:-}" in
     if [ -f "$TARGET" ]; then sync_script; fi
     ;;
   status)
-    echo "statusLine command: $(current_cmd || true)"
+    cmd=$(current_cmd || true)
+    if [ "$cmd" = "$TARGET" ]; then echo "burnline is active: statusLine -> $cmd"
+    else echo "burnline is not active; statusLine command: ${cmd:-none}"; fi
     [ -f "$TARGET" ] && echo "Installed copy: $TARGET" || echo "Not installed"
     ;;
   *) echo "usage: setup.sh <install|uninstall|sync|status>" >&2; exit 1 ;;

@@ -1,6 +1,6 @@
 ---
 allowed-tools: ["Bash(${CLAUDE_PLUGIN_ROOT}/scripts/setup.sh:*)"]
-description: Remove the burnline status line from ~/.claude/settings.json
+description: Remove burnline from ~/.claude/settings.json
 ---
 
 Uninstaller output:

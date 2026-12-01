@@ -1,6 +1,6 @@
 # burnline
 
-A Claude Code plugin that adds a status line with:
+A Claude Code plugin that shows a line at the bottom of the screen with:
 
 - current model;
 - context window usage bar (percent and tokens used / window size);
@@ -33,10 +33,11 @@ Or add the marketplace first, then install from it:
 /burnline:install
 ```
 
-Plugins cannot set `statusLine` on their own, so `/burnline:install` does it:
-it copies the script to `~/.claude/burnline/statusline.sh` (a path that stays
-the same across plugin updates) and points `statusLine` in `~/.claude/settings.json`
-at it. If you already had a status line, settings are backed up to
+burnline runs as Claude Code's `statusLine` command. Plugins cannot set
+`statusLine` on their own, so `/burnline:install` does it: it copies the script
+to `~/.claude/burnline/burnline.sh` (a path that stays the same across plugin
+updates) and points `statusLine` in `~/.claude/settings.json` at it. If
+`statusLine` was already set to something else, settings are backed up to
 `~/.claude/settings.json.burnline.bak` first.
 
 A `SessionStart` hook refreshes the copied script after plugin updates.
@@ -45,7 +46,7 @@ A `SessionStart` hook refreshes the copied script after plugin updates.
 
 | Command | What it does |
 | --- | --- |
-| `/burnline:install` | Enable the status line |
+| `/burnline:install` | Enable burnline |
 | `/burnline:uninstall` | Remove it from settings and delete the copied script |
 | `/burnline:status` | Show whether it is active |
 
@@ -64,7 +65,7 @@ See [CHANGELOG.md](CHANGELOG.md).
 .claude-plugin/plugin.json   plugin manifest
 commands/                    slash commands
 hooks/hooks.json             SessionStart sync hook
-scripts/statusline.sh        the status line renderer
+scripts/burnline.sh          the burnline renderer
 scripts/setup.sh             install / uninstall / sync / status
 CHANGELOG.md                 release notes
 ```

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0 — 2026-12-01
+
+Rename the installed script to burnline.sh.
+
+- The renderer is now `scripts/burnline.sh` and installs to
+  `~/.claude/burnline/burnline.sh` instead of `statusline.sh`
+- /burnline:status now says whether burnline is active
+
 ## 0.1.2 — 2026-12-01
 
 - Ship the 0.1.1 command fix as an update: the 0.1.1 release still reported
