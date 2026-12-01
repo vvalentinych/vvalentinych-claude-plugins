@@ -1,0 +1,15 @@
+# Changelog
+
+## 0.1.0 — 2026-12-01
+
+Initial release.
+
+- Status line with the current model name
+- Context window usage bar with percent and tokens used / window size
+- Session cost in USD
+- 5-hour and weekly rate-limit bars with time until reset
+- Bars turn yellow at 50% and red at 80%
+- /burnline:install, /burnline:uninstall, /burnline:status commands
+- Settings are backed up before replacing an existing status line
+- Installed script is refreshed automatically after plugin updates
+- BURNLINE_DEBUG=1 saves the last status line payload for debugging

@@ -1,0 +1,14 @@
+{
+  "name": "burnline",
+  "version": "0.1.0",
+  "description": "Status line with model, context window usage, session cost and 5-hour/weekly rate-limit bars",
+  "author": {
+    "name": "Vadim Kalmykov",
+    "email": "vvalentinych.kalmykov@gmail.com",
+    "url": "https://github.com/vvalentinych"
+  },
+  "homepage": "https://github.com/vvalentinych/vvalentinych-claude-plugins/tree/main/plugins/burnline",
+  "repository": "https://github.com/vvalentinych/vvalentinych-claude-plugins",
+  "license": "MIT",
+  "keywords": ["statusline", "context", "cost", "rate-limits"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "vvalentinych-claude-plugins",
+  "description": "Claude Code plugins by Vadim Kalmykov",
+  "owner": {
+    "name": "Vadim Kalmykov",
+    "email": "vvalentinych.kalmykov@gmail.com",
+    "url": "https://github.com/vvalentinych"
+  },
+  "plugins": [
+    {
+      "name": "burnline",
+      "source": "./plugins/burnline",
+      "description": "Status line with model, context window usage, session cost and rate-limit bars"
+    }
+  ]
+}
